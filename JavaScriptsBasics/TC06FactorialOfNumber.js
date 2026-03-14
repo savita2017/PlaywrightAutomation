@@ -1,6 +1,7 @@
 function factorial(n) {
     if (n < 0) return undefined;
-    if (n === 0 || n === 1) return 1;
+    if (n === 0 || n === 1) return 1; //"===" is used for strict equality check, 
+                                    // which checks both value and type
     return n * factorial(n - 1);
 }
 

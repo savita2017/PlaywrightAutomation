@@ -3,7 +3,7 @@ const num1 = 5;
 const num2 = 10;
 const sum = num1 + num2;
 console.log(`The sum of ${num1} and ${num2} is ${sum}`);
-
+console.log("Adding numbers using function");
 function operationOnTwoNumbers() //function declaration
 {
     var num1 = 5;
@@ -42,6 +42,7 @@ let age = 25;
 // same variable within the same scope, which helps prevent accidental overwriting of variables.
 //let age = 30; //Error: Identifier 'age' has already been declared (re-declaration is not allowed)
 age = 30; //Re-assignment is allowed
+console.log("Using let keyword");
 console.log(`The age is ${age}`);
 if (true) {
     let city = "New York";
